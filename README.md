@@ -2,6 +2,8 @@
 
 **A self-hosted developer control plane for deployments, uptime, GitHub, media, secrets, and users.**
 
+<img src="https://res.cloudinary.com/bcdhsln3/image/upload/v1796234972/dev-dashboard/izkfgah8m1efvflulj8m.png">
+
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React-19-61dafb)](https://react.dev/)
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8)](https://tailwindcss.com/)
